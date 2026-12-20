@@ -23,8 +23,7 @@ figures) of the paper; the file name gives the figure number.
 
 Inputs are spreadsheets (.xlsx) of measured values, read by file name inside each
 script. Put the data files in the MATLAB working folder (or edit the file names in
-the `readtable` calls), then run the script. Raw data are available from the authors
-or the paper's supplementary information.
+the `readtable` calls), then run the script.
 
 ## Scripts
 ### Fig3_FRAP.m 
