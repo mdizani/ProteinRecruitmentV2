@@ -55,3 +55,7 @@ creates a scatterplot to show the Pearson’s Coefficient correlation between th
 
 ### Figures_S12_S13_S14_oxDNA_angles.m and Figures_S15_oxDNA_Psi.m 
 trajectory files from oxDNA simulations across 4000 time points. At each time point, it creates vectors to represent each nanostar arm and calculates the angles between them. 
+
+## License
+
+MIT. See [LICENSE](LICENSE). If you use this code, please cite the paper above.
